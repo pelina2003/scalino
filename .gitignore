@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# next
+.next/
+out/
+
+# env - ΠΟΤΕ ΜΗΝ ΑΝΕΒΑΖΕΙΣ ΑΥΤΟ ΣΤΟ INTERNET
+.env.local
+.env*.local
+
+# data (reservations & settings - keep locally)
+data/
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
